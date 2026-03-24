@@ -1,0 +1,10 @@
+<h1>Tienda de Productos</h1>
+
+<app-product-form
+  (agregarProducto)="agregarProducto($event)">
+</app-product-form>
+
+<app-product-list
+  [productos]="productos"
+  (eliminarProducto)="eliminarProducto($event)">
+</app-product-list>

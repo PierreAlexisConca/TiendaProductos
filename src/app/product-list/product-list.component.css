@@ -1,0 +1,62 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  padding: 15px;
+  border-radius: 12px;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.precio {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.descripcion {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+/* 🎨 COLORES POR CATEGORÍA */
+.fruta {
+  background: #ffe5e5;
+}
+
+.verdura {
+  background: #e5ffe5;
+}
+
+.bebida {
+  background: #e5e5ff;
+}

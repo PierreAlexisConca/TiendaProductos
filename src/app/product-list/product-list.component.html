@@ -1,0 +1,26 @@
+<div class="grid">
+
+  <div class="card"
+       *ngFor="let producto of productos; let i = index"
+       [ngClass]="producto.categoria.toLowerCase()">
+
+    <h3>{{ producto.nombre }}</h3>
+
+    <p class="precio">S/ {{ producto.precio }}</p>
+
+    <p class="descripcion">
+      {{ producto.descripcion }}
+    </p>
+
+    <div class="info">
+      <span>{{ producto.categoria }}</span>
+      <span>Stock: {{ producto.cantidad }}</span>
+    </div>
+
+    <button class="delete-btn" (click)="eliminar(i)">
+      Eliminar
+    </button>
+
+  </div>
+
+</div>
